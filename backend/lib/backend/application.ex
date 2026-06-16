@@ -12,6 +12,8 @@ defmodule Backend.Application do
       # {Backend.Worker, arg}
     ]
 
+    Io.puts("Yoyoyyoooo")
+
     # See https://hexdocs.pm/elixir/Supervisor.html
     # for other strategies and supported options
     opts = [strategy: :one_for_one, name: Backend.Supervisor]
